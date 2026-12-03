@@ -79,8 +79,8 @@ class ThemeTest extends WP_UnitTestCase {
     $this->assertStringContainsString( 'Getting Started', $html );
     $this->assertStringContainsString( 'The Add-on Plugin', $html );
     $this->assertStringContainsString( 'https://wordpress.org/support/theme/coldbox/reviews/#new-post', $html );
-    $this->assertStringContainsString( 'id="upgrade-notice"', $html );
-    $this->assertStringContainsString( 'These notices describe past releases.', $html );
+    $this->assertStringNotContainsString( 'id="upgrade-notice"', $html );
+    $this->assertStringContainsString( 'id="changelog"', $html );
     $this->assertStringContainsString( '<h3>1.10.0', $html );
     $this->assertStringNotContainsString( '### 1.10.0', $html );
     // Historical release entries may name retired features; invitations and sales links must stay absent.
