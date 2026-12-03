@@ -1,4 +1,4 @@
-### 1.10.1
+### 1.10.1 <small> - December 3rd, 2026</small>
 
 * Removed outdated notices from the About Coldbox page
 * Updated build and test dependencies
