@@ -15,8 +15,8 @@ test('About keeps review links and one changelog, with both shortcuts working', 
     .toHaveAttribute('href', 'https://wordpress.org/support/theme/coldbox/reviews/#new-post');
   await expect(page.locator('#upgrade-notice')).toHaveCount(0);
   await expect(body.getByRole('heading', {name: 'Changelog', exact: true})).toHaveCount(1);
-  await expect(page.locator('#changelog h3').first()).toHaveText(/^1\.10\.0(?:\s+-\s+.+)?$/);
-  await expect(page.locator('#changelog ul').first()).toContainText('Mobile menu');
+  await expect(page.locator('#changelog h3').first()).toHaveText(/^1\.10\.1(?:\s+-\s+.+)?$/);
+  await expect(page.locator('#changelog ul').first()).toContainText('Removed outdated notices');
   await expect(body).not.toContainText(/please let me know|email me|feel free to get in touch|Need Help\?/i);
   await expect(body.locator('a[href^="mailto:"]')).toHaveCount(0);
   await body.getByRole('link', {name: 'Changelog', exact: true}).click();

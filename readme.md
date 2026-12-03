@@ -1,4 +1,4 @@
-# Coldbox v1.10.0
+# Coldbox v1.10.1
 
 [![CI](https://github.com/mirucon/coldbox/actions/workflows/ci.yml/badge.svg)](https://github.com/mirucon/coldbox/actions/workflows/ci.yml) [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmirucon%2Fcoldbox.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmirucon%2Fcoldbox?ref=badge_shield) [![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 
@@ -7,7 +7,7 @@
 A beautiful blog-focused WordPress theme - Coldbox. It helps increase site traffic from Google and SNS. It is easy to customize, lightweight, SEO friendly, and quicker load. This theme is fully laid out with the Flexbox module, that is, it is really flexible.
 
 **Contributors**: [@mirucon](https://profiles.wordpress.org/mirucon/)  
-**Version**: 1.10.0\
+**Version**: 1.10.1\
 **Requires at least**: WordPress 5.2
 **Tested up to**: WordPress 7.1
 **Requires PHP**: 7.4
@@ -82,6 +82,11 @@ Source: https://github.com/simple-icons/simple-icons/tree/9.21.0\
 License: CC0 1.0; see assets/icons/LICENSE.md.
 
 ## Changelog
+
+1.10.1
+
+* Removed outdated notices from the About Coldbox page
+* Updated build and test dependencies
 
 1.10.0
 

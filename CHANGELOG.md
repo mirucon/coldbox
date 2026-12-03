@@ -1,3 +1,8 @@
+### 1.10.1
+
+* Removed outdated notices from the About Coldbox page
+* Updated build and test dependencies
+
 ### 1.10.0 <small> - November 10th, 2026</small>
 
 * Theme now requires WordPress 5.2 and PHP 7.4 or higher

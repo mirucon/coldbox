@@ -81,8 +81,8 @@ class ThemeTest extends WP_UnitTestCase {
     $this->assertStringContainsString( 'https://wordpress.org/support/theme/coldbox/reviews/#new-post', $html );
     $this->assertStringNotContainsString( 'id="upgrade-notice"', $html );
     $this->assertStringContainsString( 'id="changelog"', $html );
-    $this->assertStringContainsString( '<h3>1.10.0', $html );
-    $this->assertStringNotContainsString( '### 1.10.0', $html );
+    $this->assertStringContainsString( '<h3>' . CD_VER, $html );
+    $this->assertStringNotContainsString( '### ' . CD_VER, $html );
     // Historical release entries may name retired features; invitations and sales links must stay absent.
     $this->assertDoesNotMatchRegularExpression( '/mailto:|please let me know|Need Help\?|feel free to get in touch|https:\/\/coldbox\.miruc\.co\/(?:addons\/)?google-adsense-extension/i', $html );
   }
