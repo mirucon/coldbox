@@ -7,11 +7,11 @@
   "homepage": "https://coldbox.miruc.co/",
   "devDependencies": {
     "@fortawesome/fontawesome-free": "7.3.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "axe-core": "4.14.1",
     "esbuild": "0.28.2",
     "highlight.js": "11.12.0",
-    "marked": "18.2.1"
+    "marked": "18.4.0"
   },
   "allowScripts": {
     "esbuild": true
